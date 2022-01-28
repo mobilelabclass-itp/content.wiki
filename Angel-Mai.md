@@ -1,6 +1,6 @@
 # Week 01
 What was your first programming Language and what year did you learn it?
-<p>*  Introductory C++ back in sophomore year of college (2017)</p>
+*  <p>Introductory C++ back in sophomore year of college (2017)</p>
 
 What is your favorite programming Language?
 <p>*  JavaScript</p>
