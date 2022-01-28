@@ -1,9 +1,21 @@
-Welcome to the Mobile App Development Lab 2022 content wiki!
+# Welcome to the Mobile App Development Lab 2022 content wiki
 
-Create you own page here.
+## Week 01 - In class
 
-Answer these questions:
+Create you own page from the page. Use the _New Page_ button on the top right.
+
+Answer these questions on your page.
 
 - What was your first programming Language and what year did you learn it?
 - What is your favorite programming Language?
 - If you have a concept for an app you'd like to build in this class, please describe in 1 - 2 sentences.
+
+## Week 01
+
+### Week 01 Questions
+
+- Your Name: Your question
+
+### Week 01 Homework Links
+
+- Your Name -- [Title of repo entry](Link to your repo) -- any other comments
