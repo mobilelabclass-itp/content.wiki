@@ -1,5 +1,6 @@
-What was your first programming Language and what year did you learn it?
+What was your first programming Language and what year did you learn it? - I learned javascript first in ICM class at ITP.
 
-What is your favorite programming Language?
+
+What is your favorite programming Language? - I am still quite new to programming, in addition to javascript using P5, I am also getting not know Python this semester. 
 
 If you have a concept for an app you'd like to build in this class, please describe in 1 - 2 sentences.
