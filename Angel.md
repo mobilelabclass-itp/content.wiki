@@ -1,0 +1,7 @@
+* What was your first programming Language and what year did you learn it?
+Introductory C++ back in sophomore year of college (2017)
+
+* What is your favorite programming Language?
+JavaScript
+
+* If you have a concept for an app you'd like to build in this class, please describe in 1 - 2 sentences.
