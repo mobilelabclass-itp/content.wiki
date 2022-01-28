@@ -1,0 +1,1 @@
+My first programming language was Java in 2014, and my favorite programming language is C++. I don't have any ideas at the moment for a final app project.
