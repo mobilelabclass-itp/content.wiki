@@ -15,7 +15,7 @@ Answer these questions on your page.
 ### Week 01 Questions
 
 - Your Name: Your question
-- Lauren Chun: 
+- Lauren Chun: <br>
 <strong> What was your first programming Language and what year did you learn it? </strong> 
 The first programming language I learned was JS in 2017. (Prior to that I learned scratch).
 
