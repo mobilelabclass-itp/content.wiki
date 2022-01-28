@@ -2,7 +2,7 @@
 
 ## Week 01 - In class
 
-Create you own page from the page. Use the _New Page_ button on the top right.
+Create your own page. Use the _New Page_ button on the top right.
 
 Answer these questions on your page.
 
