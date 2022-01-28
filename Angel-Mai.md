@@ -5,3 +5,4 @@ Introductory C++ back in sophomore year of college (2017)
 JavaScript
 
 * If you have a concept for an app you'd like to build in this class, please describe in 1 - 2 sentences.
+I'd like to develop a social platform for NFTs and NFT holders
