@@ -1,4 +1,6 @@
 ## Week 1
+
+[Homework Exercises](Link to your repo)
 <!--review 00-Playground.playground
 
 create a git repo for homework exercises and projects
