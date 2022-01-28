@@ -18,4 +18,4 @@ Answer these questions on your page.
 
 ### Week 01 Homework Links
 
-- Your Name -- [Title of repo entry](Link to your repo) -- any other comments
+- Your Name -- [Title of repo](Link to your repo) -- any other comments
