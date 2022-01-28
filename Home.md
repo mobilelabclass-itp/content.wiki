@@ -19,3 +19,4 @@ Answer these questions on your page.
 ### Week 01 Homework Links
 
 - Your Name -- [Title of repo](Link to your repo) -- any other comments
+- Lauren Chun -- [Week 1](https://github.com/mobilelabclass-itp/content/wiki/Lauren-Chun)
