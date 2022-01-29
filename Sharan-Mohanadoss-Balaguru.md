@@ -5,7 +5,7 @@ I am new to programming language, P5.js was my first programing language. I hope
 
 # What is your favorite programming Language?
 
-I've just started learning JavaScript, Node.JS and Python. Swift will be my 4th programing language. I am hoping it's SWIFT given that it does a better job than Python and JavaScript. 
+I've just started learning JavaScript and Python. Swift will be my 3rd programing language. I am hoping it's SWIFT given that it does a better job than Python and JavaScript. 
 
 # If you have a concept for an app you'd like to build in this class, please describe in 1 - 2 sentences.
 
