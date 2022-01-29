@@ -31,4 +31,4 @@ Answer these questions on your page.
 
 - Your Name -- [Title of repo](Link to your repo) -- any other comments
 - Lauren Chun -- [Week 1](https://github.com/mobilelabclass-itp/content/wiki/Lauren-Chun)
-- Sharan Mohanadoss Balguru -- [Week 1] 
+- Sharan Mohanadoss Balguru -- [[Week 1](https://github.com/sharandoss/sharan/wiki/Mobile-App-Development)] 
