@@ -3,3 +3,5 @@
 2. Favorite programming language: probably JS. 
 3. App project idea: don't know yet. 
 
+### week 1 repo
+[repo](https://github.com/cl5535/Week-1-)
