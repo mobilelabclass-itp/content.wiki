@@ -39,6 +39,6 @@ Answer these questions on your page.
 - Phil Lee -- [Week 1] ([repo](https://github.com/cl5535/Week-1-))
 - Doris Dong --[[Week 1 HW](https://github.com/ddong819/Mobile-App-Development-Lab/tree/main/Week%201)]
 - Jiaxin(Ellie) Huang --[[WEEK1](https://github.com/elliehjx/Mobile-App-Development-Lab/tree/main/Week%201%20HW)] 
-- Yuan Fang --[WEEK 1] 
+- Yuan Fang --[[week 1](https://github.com/realyf/MobileLab2022)] 
 - Yilin Zou -- [week1](https://github.com/yilinzou/Mobileappdevelopmentstudio)
 - Yiting Zeng -- [Homework](https://github.com/yz7720/Mobile-App-Development)
