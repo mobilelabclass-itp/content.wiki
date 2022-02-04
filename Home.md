@@ -36,3 +36,4 @@ Answer these questions on your page.
 - Doris Dong --[Week 1]
 - Jiaxin(Ellie) Huang --[Week 1]
 - Yuan Fang --[Week 1]
+- Yilin Zou -- [week1](https://github.com/yilinzou/Mobileappdevelopmentstudio)
