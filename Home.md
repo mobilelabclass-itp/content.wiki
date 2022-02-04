@@ -43,3 +43,4 @@ Answer these questions on your page.
 - Yilin Zou -- [week1](https://github.com/yilinzou/Mobileappdevelopmentstudio)
 - Yiting Zeng -- [Homework](https://github.com/yz7720/Mobile-App-Development)
 - Frank Dulko -- [MobileAppDevLab](https://github.com/frankdulko/MobileAppDevLab/blob/main/WEEK1.playground.zip)
+- Angel Mai -- [Homework](https://github.com/angelmai301/mobile-lab)
