@@ -47,4 +47,4 @@ Answer these questions on your page.
 - Angel Mai -- [Homework](https://github.com/angelmai301/mobile-lab)
 - Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab))
 - Renfei Wang -- [Week 1](https://github.com/renfei0317/renfei-wang-molab.git)
-- Kristina You -- [Week 1](https://github.com/kristinayou00/kristina-you-molab-1)
+- Kristina You -- [Week 1](https://github.com/kristinayou00/kristina-you-molab)
