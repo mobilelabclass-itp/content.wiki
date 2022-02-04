@@ -46,4 +46,4 @@ Answer these questions on your page.
 - Sharan Mohanadoss -- [[Week 1](https://github.com/sharandoss/Mobile-App-Application.git)]
 - Angel Mai -- [Homework](https://github.com/angelmai301/mobile-lab)
 - Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab))
-- Renfei Wang -- [Week 1](https://github.com/renfei0317/renfei-wang-molab.gitv)
+- Renfei Wang -- [Week 1](https://github.com/renfei0317/renfei-wang-molab.git)
