@@ -35,3 +35,4 @@ Answer these questions on your page.
 - Phil Lee -- [Week 1] ([repo](https://github.com/cl5535/Week-1-))
 - Doris Dong --[Week 1]
 - Jiaxin(Ellie) Huang --[Week 1]
+- Yuan Fang --[Week 1]
