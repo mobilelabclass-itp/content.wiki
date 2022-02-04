@@ -12,7 +12,7 @@
 
 ### Week 02 Homework Links
 
-- Your Name -- [Title](Link) -- any other comments
+- Your Name -- [Title for your link](Link to your repo) -- any other comments
 
 ---
 
