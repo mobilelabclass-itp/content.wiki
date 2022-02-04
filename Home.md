@@ -45,4 +45,4 @@ Answer these questions on your page.
 - Frank Dulko -- [frankdulko-molab](https://github.com/frankdulko/frankdulko-molab)
 - Sharan Mohanadoss -- [[Week 1](https://github.com/sharandoss/Mobile-App-Application.git)]
 - Angel Mai -- [Homework](https://github.com/angelmai301/mobile-lab)
-- Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab)
+- Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab))
