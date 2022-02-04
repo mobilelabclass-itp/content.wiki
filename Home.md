@@ -1,7 +1,5 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
-## Week 02 - In class
-
 ## Week 02 Homework
 
 - create a Xcode playground that uses print function to create ascii art and add it to your repo
