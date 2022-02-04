@@ -42,7 +42,7 @@ Answer these questions on your page.
 - Yuan Fang --[[week 1](https://github.com/realyf/MobileLab2022)] 
 - Yilin Zou -- [week1](https://github.com/yilinzou/Mobileappdevelopmentstudio)
 - Yiting Zeng -- [Homework](https://github.com/yz7720/Mobile-App-Development)
-- Frank Dulko -- [MobileAppDevLab](https://github.com/frankdulko/MobileAppDevLab/blob/main/WEEK1.playground.zip)
+- Frank Dulko -- [frankdulko-molab](https://github.com/frankdulko/frankdulko-molab)
 - Sharan Mohanadoss -- [[Week 1](https://github.com/sharandoss/Mobile-App-Application.git)]
 - Angel Mai -- [Homework](https://github.com/angelmai301/mobile-lab)
 - Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab)
