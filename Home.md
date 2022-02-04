@@ -35,7 +35,7 @@ Answer these questions on your page.
 ### Week 01 Homework Links
 
 - Your Name -- [Title of repo](Link to your repo) -- any other comments
-- Lauren Chun -- [Week 1 Homework](https://github.com/lmchun/mobileappdev22)
+- Lauren Chun -- [Week 1 Homework](https://github.com/lmchun/chun-lauren-moblab22)
 - Phil Lee -- [Week 1] ([repo](https://github.com/cl5535/Week-1-))
 - Doris Dong --[[Week 1 HW](https://github.com/ddong819/Mobile-App-Development-Lab/tree/main/Week%201)]
 - Jiaxin(Ellie) Huang --[[WEEK1](https://github.com/elliehjx/Mobile-App-Development-Lab/tree/main/Week%201%20HW)] 
