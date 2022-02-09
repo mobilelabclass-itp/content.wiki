@@ -35,16 +35,16 @@ Answer these questions on your page.
 ### Week 01 Homework Links
 
 - Your Name -- [Title of homework](Link homework within your repo) -- any other comments
+<!-- - Angel Mai -- [Homework](https://github.com/angelmai301/mobile-lab) -->
+- Doris Dong --[[Week 1 HW](https://github.com/ddong819/Mobile-App-Development-Lab/tree/main/Week%201)]
+- Frank Dulko -- [frankdulko-molab](https://github.com/frankdulko/frankdulko-molab)
+- Jiaxin(Ellie) Huang --[[WEEK1](https://github.com/elliehjx/Mobile-App-Development-Lab/tree/main/Week%201%20HW)]
+- Kristina You -- [Week 1](https://github.com/kristinayou00/kristina-you-molab)
 - Lauren Chun -- [Week 1 Homework](https://github.com/lmchun/chun-lauren-moblab22)
 - Phil Lee -- [Week 1] ([repo](https://github.com/cl5535/Week-1-))
-- Doris Dong --[[Week 1 HW](https://github.com/ddong819/Mobile-App-Development-Lab/tree/main/Week%201)]
-- Jiaxin(Ellie) Huang --[[WEEK1](https://github.com/elliehjx/Mobile-App-Development-Lab/tree/main/Week%201%20HW)]
-- Yuan Fang --[[week 1](https://github.com/realyf/MobileLab2022)]
+- Renfei Wang -- [Week 1](https://github.com/renfei0317/renfei-wang-molab.git)
+- Sharan Mohanadoss -- [[Week 1](https://github.com/sharandoss/Mobile-App-Application.git)]
+- Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab))
 - Yilin Zou -- [week1](https://github.com/yilinzou/Mobileappdevelopmentstudio)
 - Yiting Zeng -- [Homework](https://github.com/yz7720/Mobile-App-Development)
-- Frank Dulko -- [frankdulko-molab](https://github.com/frankdulko/frankdulko-molab)
-- Sharan Mohanadoss -- [[Week 1](https://github.com/sharandoss/Mobile-App-Application.git)]
-- Angel Mai -- [Homework](https://github.com/angelmai301/mobile-lab)
-- Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab))
-- Renfei Wang -- [Week 1](https://github.com/renfei0317/renfei-wang-molab.git)
-- Kristina You -- [Week 1](https://github.com/kristinayou00/kristina-you-molab)
+<!-- - Yuan Fang --[[week 1](https://github.com/realyf/MobileLab2022)] -->
