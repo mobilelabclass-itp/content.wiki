@@ -10,7 +10,7 @@
 
 ### Week 02 Homework Links
 
-- Your Name -- [Title for your link](Link to your repo) -- any other comments
+- Your Name -- [Title of homework](Link homework within your repo) -- any other comments
 
 ---
 
@@ -34,12 +34,12 @@ Answer these questions on your page.
 
 ### Week 01 Homework Links
 
-- Your Name -- [Title of repo](Link to your repo) -- any other comments
+- Your Name -- [Title of homework](Link homework within your repo) -- any other comments
 - Lauren Chun -- [Week 1 Homework](https://github.com/lmchun/chun-lauren-moblab22)
 - Phil Lee -- [Week 1] ([repo](https://github.com/cl5535/Week-1-))
 - Doris Dong --[[Week 1 HW](https://github.com/ddong819/Mobile-App-Development-Lab/tree/main/Week%201)]
-- Jiaxin(Ellie) Huang --[[WEEK1](https://github.com/elliehjx/Mobile-App-Development-Lab/tree/main/Week%201%20HW)] 
-- Yuan Fang --[[week 1](https://github.com/realyf/MobileLab2022)] 
+- Jiaxin(Ellie) Huang --[[WEEK1](https://github.com/elliehjx/Mobile-App-Development-Lab/tree/main/Week%201%20HW)]
+- Yuan Fang --[[week 1](https://github.com/realyf/MobileLab2022)]
 - Yilin Zou -- [week1](https://github.com/yilinzou/Mobileappdevelopmentstudio)
 - Yiting Zeng -- [Homework](https://github.com/yz7720/Mobile-App-Development)
 - Frank Dulko -- [frankdulko-molab](https://github.com/frankdulko/frankdulko-molab)
