@@ -1,2 +1,0 @@
-My favorite and only programming language is JavaScript, with some knowledge in HTML, CSS.
-I would love to develop a dream diary, that visualize the emotion of people's dream, I had this idea few years ago, check https://www.popolandruii.com/dreco
