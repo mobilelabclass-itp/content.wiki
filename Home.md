@@ -11,7 +11,7 @@
 ### Week 02 Homework Links
 
 - Your Name -- [Title of homework](Link homework within your repo) -- any other comments
-- Yiting Zeng -- [Week 2 homework](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%202/asciiart.playground) -- 
+- Yiting Zeng -- [Week 2 homework](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%202/asciiart.playground)
 
 
 ---
