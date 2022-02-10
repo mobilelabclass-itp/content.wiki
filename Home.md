@@ -12,7 +12,7 @@
 
 - Your Name -- [Title of homework](Link homework within your repo) -- any other comments
 - Yiting Zeng -- [Week 2 homework](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%202/asciiart.playground)
-
+- Yilin Zou -- [week2 homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week2Bullseye)
 
 ---
 
