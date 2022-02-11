@@ -18,7 +18,7 @@
 - Lauren Chun -- [week 2 hw](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk2-playground/week2-playgroundjodi.playground)
 - Sharan Mohanadoss -- [[Week 2](https://github.com/sharandoss/Mobile-Applications-.git)]
 - Yona Ngo -- [Week 2](https://github.com/yonaymoris/YonaNgo-moblab/tree/master/Week%202/asciiart.playground)
-- Ellie Huang -- [[Week 2 HW](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week2%20HW.playground)
+- Ellie Huang -- [[Week 2 HW]](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week2%20HW.playground)
 ---
 
 ## Week 01 - In class
