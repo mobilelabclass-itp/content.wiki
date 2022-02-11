@@ -14,6 +14,7 @@
 - Yiting Zeng -- [Week 2 homework](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%202/asciiart.playground)
 - Yilin Zou -- [week2 homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week2Bullseye)
 - Frank Dulko -- [Week 2 Homework](https://github.com/frankdulko/frankdulko-molab/tree/main/WEEK2-InClass.playground)
+- Phil Lee -- [[week 2 homework](https://github.com/cl5535/Phil-Lee-molab)]
 
 ---
 
