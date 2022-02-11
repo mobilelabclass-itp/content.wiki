@@ -12,7 +12,9 @@ My favorite language is JS since I am the most comfortable in it.
 I would like to make an XR app, something sandbox like, but still meaningful.
 write a brief description on your wiki page about your plan to learn Swift programming fundamentals
 
-[Homework Exercises](Link to your repo)
+[Homework Exercises](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk1-playground)
+<br>
+ I wanted to make a hokusai painting out of emojis similar to [Carla Gannis's Garden of Earthly Delights](http://carlagannis.com/blog/prints/gardenofemojidelights/)
 
 <!--review 00-Playground.playground
 
