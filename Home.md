@@ -16,6 +16,7 @@
 - Frank Dulko -- [Week 2 Homework](https://github.com/frankdulko/frankdulko-molab/tree/main/WEEK2-InClass.playground)
 - Phil Lee -- [[week 2 homework](https://github.com/cl5535/Phil-Lee-molab)]
 - Lauren Chun -- [week 2 hw](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk2-playground/week2-playgroundjodi.playground)
+- Sharan Mohanadoss -- [[Week 2](https://github.com/sharandoss/Mobile-Applications-.git)]
 ---
 
 ## Week 01 - In class
