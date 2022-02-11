@@ -25,8 +25,8 @@ eg. variables, for loops, arrays
 add a link to your repo on the wiki home page
 -->
 
-<!-- ## Week 2 -->
-
+ ## Week 2 
+[Homework Exercise](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk2-playground/week2-playgroundjodi.playground)
 <strong> </strong>
 
 <!-- ## Week 3 -->
