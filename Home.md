@@ -17,6 +17,7 @@
 - Phil Lee -- [[week 2 homework](https://github.com/cl5535/Phil-Lee-molab)]
 - Lauren Chun -- [week 2 hw](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk2-playground/week2-playgroundjodi.playground)
 - Sharan Mohanadoss -- [[Week 2](https://github.com/sharandoss/Mobile-Applications-.git)]
+- Yona Ngo -- [Week 2](https://github.com/yonaymoris/YonaNgo-moblab/tree/master/Week%202/asciiart.playground)
 ---
 
 ## Week 01 - In class
@@ -52,4 +53,5 @@ Answer these questions on your page.
 - Yilan Gao -- [Week 1] ([repo](https://github.com/yilangao/yilangao-molab))
 - Yilin Zou -- [week1](https://github.com/yilinzou/Mobileappdevelopmentstudio)
 - Yiting Zeng -- [Homework](https://github.com/yz7720/Mobile-App-Development)
+- Yona Ngo -- [Week 1](https://github.com/yonaymoris/YonaNgo-moblab/tree/master/Week%201/emojis.playground)
 <!-- - Yuan Fang --[[week 1](https://github.com/realyf/MobileLab2022)] -->
