@@ -1,5 +1,20 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
+## Week 03 Homework
+
+- create your own multi-screen SwiftUI app, ok to run in simulator
+  - **Due by Thursday 11:59pm Feb 17**
+
+### Week 03 Your Questions
+
+- Your Name: Your question
+
+### Week 03 Homework Links
+
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/.../Week03-Homework) -- any other comments
+
+---
+
 ## Week 02 Homework
 
 - create a Xcode playground that uses print function to create ascii art and add it to your repo
@@ -20,6 +35,7 @@
 - Yona Ngo -- [Week 2](https://github.com/yonaymoris/YonaNgo-moblab/tree/master/Week%202/asciiart.playground)
 - Ellie Huang -- [[Week 2 HW]](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week2%20HW.playground)
 - Nick Boss -- [[HW2]](https://github.com/nbossn/nickboss-molab/tree/main/molab-hw2-nickboss)
+
 ---
 
 ## Week 01 - In class
