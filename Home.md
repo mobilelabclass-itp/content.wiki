@@ -35,6 +35,7 @@
 - Yona Ngo -- [Week 2](https://github.com/yonaymoris/YonaNgo-moblab/tree/master/Week%202/asciiart.playground)
 - Ellie Huang -- [[Week 2 HW]](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week2%20HW.playground)
 - Nick Boss -- [[HW2]](https://github.com/nbossn/nickboss-molab/tree/main/molab-hw2-nickboss)
+- Adnan Aga -- [[HW2]](https://github.com/adnanaga/MoLab/tree/main/Week%202/Week2.playground)
 
 ---
 
