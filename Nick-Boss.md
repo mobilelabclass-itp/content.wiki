@@ -1,3 +1,5 @@
+# Week 1
+---
 My first programming language was Design by Numbers from John Meida.
 
 Python
