@@ -12,7 +12,7 @@
 ### Week 03 Homework Links
 
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/.../Week03-Homework) -- any other comments
-
+- Yiting Zeng -- [Week 3 Homework](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203)
 ---
 
 ## Week 02 Homework
