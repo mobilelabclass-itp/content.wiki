@@ -16,6 +16,7 @@
 - Yilin Zou -- [week 3 homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week3)
 - Sharan Mohanadoss -- [Week 3 ](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-/tree/main/Assignment%203/Multiscreen) 
 - Phil Lee -- [week 3 [homework](https://github.com/cl5535/Phil-Lee-molab/tree/main/week03-multi%20page)]
+- Ellie Huang -- [week3 [Homework] (https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week3%20Homework)]
 ---
 
 ## Week 02 Homework
