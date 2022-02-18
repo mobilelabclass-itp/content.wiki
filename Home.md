@@ -8,6 +8,8 @@
 ### Week 03 Your Questions
 
 - Your Name: Your question
+--Ellie Huang: 1. how to make button able to link to other pages?
+
 
 ### Week 03 Homework Links
 
