@@ -25,6 +25,7 @@
 - Your Name: Your question
 
 -Ellie Huang: 1. how to make button able to link to other pages?
+-Frank Dulko: How to pass/update data between views?
 
 ### Week 03 Homework Links
 
@@ -35,6 +36,7 @@
 - Phil Lee -- [week 3 [homework](https://github.com/cl5535/Phil-Lee-molab/tree/main/week03-multi%20page)]
 - Ellie Huang -- [WEEK3 Homework](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week3%20Homework)
 - Lauren Chun -- [Wk 3](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk3-playground)
+- Frank Dulko -- [Week 3 HW](https://github.com/frankdulko/ChatDemo)
 
 ---
 
