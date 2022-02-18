@@ -34,6 +34,7 @@
 - Sharan Mohanadoss -- [Week 3 ](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-/tree/main/Assignment%203/Multiscreen)
 - Phil Lee -- [week 3 [homework](https://github.com/cl5535/Phil-Lee-molab/tree/main/week03-multi%20page)]
 - Ellie Huang -- [WEEK3 Homework](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week3%20Homework)
+- Lauren Chun -- [Wk 3](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk3-playground)
 
 ---
 
