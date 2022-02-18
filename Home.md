@@ -1,5 +1,20 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
+## Week 04 Homework
+
+- create your own multi-screen SwiftUI app that incorporates time and/or audio playback.
+  - **Due by Thursday 11:59pm Feb 24**
+
+### Week 04 Your Questions
+
+- Your Name: Your question
+
+### Week 04 Homework Links
+
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/.../Week03-Homework) -- any other comments
+
+---
+
 ## Week 03 Homework
 
 - create your own multi-screen SwiftUI app, ok to run in simulator
@@ -11,15 +26,15 @@
 
 -Ellie Huang: 1. how to make button able to link to other pages?
 
-
 ### Week 03 Homework Links
 
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/.../Week03-Homework) -- any other comments
 - Yiting Zeng -- [Week 3 Homework](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203)
 - Yilin Zou -- [week 3 homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week3)
-- Sharan Mohanadoss -- [Week 3 ](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-/tree/main/Assignment%203/Multiscreen) 
+- Sharan Mohanadoss -- [Week 3 ](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-/tree/main/Assignment%203/Multiscreen)
 - Phil Lee -- [week 3 [homework](https://github.com/cl5535/Phil-Lee-molab/tree/main/week03-multi%20page)]
 - Ellie Huang -- [WEEK3 Homework](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week3%20Homework)
+
 ---
 
 ## Week 02 Homework
