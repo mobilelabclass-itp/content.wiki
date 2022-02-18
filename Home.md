@@ -37,6 +37,7 @@
 - Ellie Huang -- [WEEK3 Homework](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week3%20Homework)
 - Lauren Chun -- [Wk 3](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk3-playground)
 - Frank Dulko -- [Week 3 HW](https://github.com/frankdulko/ChatDemo)
+- Doris Dong -- [Weke 3 HW](https://github.com/ddong819/Doris-Dong-Molab/tree/main/Week%203)
 
 ---
 
