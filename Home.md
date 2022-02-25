@@ -36,6 +36,7 @@ Put homework in individual git repo if you prefer
 - Phil Lee --Week 4 [HW](https://github.com/cl5535/Phil-Lee-molab.git)
 - Frank Dulko -- [WEEK4 HW](https://github.com/frankdulko/ChatDemo)
 - Yiting Zeng -- [Week4 Audio added in week3 homework folder](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203)
+- Ellie Huang -- [Week4](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week4%20Homework)
 
 ---
 
