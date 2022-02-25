@@ -28,7 +28,7 @@ Put homework in individual git repo if you prefer
 ### Week 04 Your Questions
 
 - Your Name: Your question
-- Lauren: how best do I add in audio links?
+- Lauren: is it bad to include all files (like arrays) one page?
 
 ### Week 04 Homework Links
 
