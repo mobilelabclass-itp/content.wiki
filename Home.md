@@ -1,5 +1,25 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
+## Week 05 Homework
+
+- Option 1: continue working on past homework - make use of office hours
+
+- Option 2: incorporate one of the class demos into your navigation app
+
+  - **Due by Thursday 11:59pm Mar 3**
+
+### Week 05 Your Questions
+
+- Your Name: Your question
+
+### Week 05 Homework Links
+
+Put homework in individual git repo if you prefer
+
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+
+---
+
 ## Week 04 Homework
 
 - create your own multi-screen SwiftUI app that incorporates time and/or audio playback.
@@ -11,11 +31,12 @@
 
 ### Week 04 Homework Links
 
-- Your Name -- [Title of homework](Link homework eg. yourname-molab/.../Week03-Homework) -- any other comments
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/.../Week04-Homework) -- any other comments
 - Yilin Zou -- Week 4 [homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week4%20voice)
 - Phil Lee --Week 4 [HW](https://github.com/cl5535/Phil-Lee-molab.git)
 - Frank Dulko -- [WEEK4 HW](https://github.com/frankdulko/ChatDemo)
-- Yiting Zeng -- [Week4 Audio added in week3 homework folder](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203) 
+- Yiting Zeng -- [Week4 Audio added in week3 homework folder](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203)
+
 ---
 
 ## Week 03 Homework
