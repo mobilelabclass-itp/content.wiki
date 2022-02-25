@@ -39,6 +39,7 @@ Put homework in individual git repo if you prefer
 - Yiting Zeng -- [Week4 Audio added in week3 homework folder](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203)
 - Ellie Huang -- [Week4](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week4%20Homework)
 - Lauren Chun -- [Wk 4](https://github.com/lmchun/chun-lauren-moblab22/tree/main/wk4-playground/04-Audio-ui)
+- Doris Dong -- [week 4](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%204%20hw)
 
 ---
 
