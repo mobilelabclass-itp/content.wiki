@@ -29,6 +29,7 @@ Put homework in individual git repo if you prefer
 
 - Your Name: Your question
 - Lauren: is it bad to include all files (like arrays) one page?
+- how best to nest menus
 
 ### Week 04 Homework Links
 
