@@ -15,7 +15,7 @@
 - Yilin Zou -- Week 4 [homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week4%20voice)
 - Phil Lee --Week 4 [HW](https://github.com/cl5535/Phil-Lee-molab.git)
 - Frank Dulko -- [WEEK4 HW](https://github.com/frankdulko/ChatDemo)
-- Yiting Zeng -- [Week4 Audio added in week3 homework folder] (https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203) 
+- Yiting Zeng -- [Week4 Audio added in week3 homework folder](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/Week%203) 
 ---
 
 ## Week 03 Homework
