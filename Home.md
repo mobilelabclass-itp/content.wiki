@@ -17,6 +17,7 @@
 Put homework in individual git repo if you prefer
 
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+- Yiting Zeng -- [Pet Social Place](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%205) 
 
 ---
 
