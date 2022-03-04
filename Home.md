@@ -11,6 +11,7 @@
 ### Week 05 Your Questions
 
 - Your Name: Your question
+- Ellie: How to connect tab to new swift page? 
 
 ### Week 05 Homework Links
 
