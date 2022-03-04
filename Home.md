@@ -19,6 +19,7 @@ Put homework in individual git repo if you prefer
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
 - Yiting Zeng -- [Pet Social Place](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%205) 
 - Doris Dong -- [week 5](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%205%20HW)
+- Sharan Mohanadoss -- [Parallax Effect](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-)
 
 ---
 
