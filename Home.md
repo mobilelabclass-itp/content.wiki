@@ -1,5 +1,25 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
+## Week 06 Homework
+
+- summarize your progress and challenges to date on your wiki page
+
+- continue working on past assignments
+
+  - **Due by Thursday 11:59pm Mar 10**
+
+### Week 06 Your Questions
+
+- Your Name: Your question
+
+### Week 06 Homework Links
+
+Put homework in individual git repo if you prefer
+
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+
+---
+
 ## Week 05 Homework
 
 - Option 1: continue working on past homework - make use of office hours
@@ -11,18 +31,19 @@
 ### Week 05 Your Questions
 
 - Your Name: Your question
-- Ellie: How to connect tab to new swift page? 
+- Ellie: How to connect tab to new swift page?
 
 ### Week 05 Homework Links
 
 Put homework in individual git repo if you prefer
 
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
-- Yiting Zeng -- [Pet Social Place](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%205) 
+- Yiting Zeng -- [Pet Social Place](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%205)
 - Doris Dong -- [week 5](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%205%20HW)
 - Sharan Mohanadoss -- [Parallax Effect](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-)
 - Ellie Huang -- [Week5](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week4%20Homework)
 - Yilin Zou --[Week5](https://github.com/yilinzou/yilinzou-molab/tree/main/week5%20timer)
+
 ---
 
 ## Week 04 Homework
