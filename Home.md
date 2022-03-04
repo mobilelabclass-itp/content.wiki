@@ -43,6 +43,7 @@ Put homework in individual git repo if you prefer
 - Sharan Mohanadoss -- [Parallax Effect](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-)
 - Ellie Huang -- [Week5](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week4%20Homework)
 - Yilin Zou --[Week5](https://github.com/yilinzou/yilinzou-molab/tree/main/week5%20timer)
+- Frank Dulko --[Week 5](https://github.com/frankdulko/gaggle)
 
 ---
 
