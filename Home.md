@@ -40,7 +40,7 @@ Put homework in individual git repo if you prefer
 
 - Yilin Zou --[homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week6%20timer2)
 
-- Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git)
+- Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git) -still working on audio
 
 - Frank Dulko --[WEEK 6 HW](https://github.com/frankdulko/gaggle/blob/main/README.md)
 
