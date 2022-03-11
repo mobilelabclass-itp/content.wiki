@@ -18,7 +18,7 @@ Put homework in individual git repo if you prefer
 
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
 
----
+---Yilin Zou --[homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week6%20timer2)
 
 ## Week 05 Homework
 
