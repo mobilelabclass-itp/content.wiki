@@ -44,7 +44,7 @@ Put homework in individual git repo if you prefer
 
 - Frank Dulko --[WEEK 6 HW](https://github.com/frankdulko/gaggle/blob/main/README.md)
 
-- Doris Dong -- [week 6 still woring](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%206)
+- Doris Dong -- [week 6 still working](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%206)
 
 - Yiting Zeng -- [wee6 HW](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%206)
 
