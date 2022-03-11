@@ -22,6 +22,8 @@ Put homework in individual git repo if you prefer
 
 - Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git)
 
+- Frank Dulko --[WEEK 6 HW](https://github.com/frankdulko/gaggle/blob/main/README.md)
+
 ## Week 05 Homework
 
 - Option 1: continue working on past homework - make use of office hours
