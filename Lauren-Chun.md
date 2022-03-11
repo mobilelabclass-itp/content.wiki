@@ -42,5 +42,9 @@ I was successfully able to find some examples that actually worked and created a
 
 I do not quite understand what parts are associated with some aspects of the AR and what is needed and what is not needed.
 
+The most interesting example I wanted to try to tackle was one using wayfinding and increasing contrast of edges and edge detection. I was able to find an example with plane detection. I think that I will be able to take the plane example to track the planes and highlight the edges. 
+
+If I do not do that, I plan on trying to create a filter to increase the contrast of the view to be an accessibility project. 
+
 
 <strong> </strong>
