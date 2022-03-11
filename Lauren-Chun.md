@@ -37,5 +37,10 @@ add a link to your repo on the wiki home page
 
 ## Week 6 
 This week I tackled a bunch of different AR swift examples. I had to go through and find the ones that actually worked with my device. I spent this week finding and testing examples. I had a cap of 10 tests per day per account because that was the maximum for the developer account.
-I do not quite understand what parts are 
+
+I was successfully able to find some examples that actually worked and created a spreadsheet of what it did what I could try to do in hacking it a part. 
+
+I do not quite understand what parts are associated with some aspects of the AR and what is needed and what is not needed.
+
+
 <strong> </strong>
