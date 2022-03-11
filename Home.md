@@ -42,7 +42,7 @@ Put homework in individual git repo if you prefer
 
 - Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git) -still working on audio
 
-- Frank Dulko --[WEEK 6 HW](https://github.com/frankdulko/gaggle/blob/main/README.md)
+- Frank Dulko --[WEEK 6 HW](https://github.com/frankdulko/Gaggle-App)
 
 - Doris Dong -- [week 6](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%206) --still working on it
 
