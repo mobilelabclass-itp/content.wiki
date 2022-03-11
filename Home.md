@@ -48,6 +48,9 @@ Put homework in individual git repo if you prefer
 
 - Yiting Zeng -- [wee6 HW](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%206)
 
+- Ellie Huang -- [wee6 HW Still working on it](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week4%20Homework)
+
+
 ## Week 05 Homework
 
 - Option 1: continue working on past homework - make use of office hours
