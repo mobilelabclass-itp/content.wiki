@@ -24,6 +24,8 @@ Put homework in individual git repo if you prefer
 
 - Frank Dulko --[WEEK 6 HW](https://github.com/frankdulko/gaggle/blob/main/README.md)
 
+- Doris Dong -- [week 6 still woring](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%206)
+
 ## Week 05 Homework
 
 - Option 1: continue working on past homework - make use of office hours
