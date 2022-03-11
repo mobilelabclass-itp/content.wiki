@@ -46,6 +46,8 @@ Put homework in individual git repo if you prefer
 
 - Doris Dong -- [week 6 still woring](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%206)
 
+- Yiting Zeng -- [wee6 HW](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%206)
+
 ## Week 05 Homework
 
 - Option 1: continue working on past homework - make use of office hours
