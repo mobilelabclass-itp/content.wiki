@@ -50,7 +50,7 @@ Put homework in individual git repo if you prefer
 
 - Ellie Huang -- [WEEK6 HW Still working on it](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Week4%20Homework)
 
-- Sharan Mohanadoss -- [[Week 6](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git)]
+- Sharan Mohanadoss -- [[Week 6](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git)] Work in Progress
 
 
 ## Week 05 Homework
