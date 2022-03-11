@@ -52,6 +52,8 @@ Put homework in individual git repo if you prefer
 
 - Sharan Mohanadoss -- [[Week 6](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git)] Work in Progress
 
+-Kristina You -- Still working on past assignments
+
 
 ## Week 05 Homework
 
