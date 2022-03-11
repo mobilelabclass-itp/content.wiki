@@ -1,5 +1,25 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
+## Week 07 Homework
+
+- summarize your challenges (and progress) on your wiki page
+
+- option 1: continue working on past assignments
+
+- option 2: remix one of the navigation sample apps with your content
+
+  - **Due by Thursday 11:59pm Mar 24**
+
+### Week 07 Your Questions
+
+- Your Name: Your question
+
+### Week 07 Homework Links
+
+Put homework in individual git repo if you prefer
+
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+
 ## Week 06 Homework
 
 - summarize your progress and challenges to date on your wiki page
