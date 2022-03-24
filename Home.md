@@ -19,6 +19,7 @@
 Put homework in individual git repo if you prefer
 
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+- Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git) -new audio project, WIP, will continue adding navigation
 
 ## Week 06 Homework
 
