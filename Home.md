@@ -46,6 +46,7 @@ Put homework in individual git repo if you prefer
 - Ellie Huang [Week 7](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Artseum%20Practice)
 - Yilin Zou[Week 7][homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week7) -- updated the login button function (still have some problems) and trying to work on firebase
 - Frank Dulko -- [WEEK 7 HW](https://github.com/frankdulko/Gaggle-App)
+- Doris Dong --[week 7 HW](https://github.com/ddong819/Doris-Dong-Molab/tree/main/week%207)
 
 ---
 
