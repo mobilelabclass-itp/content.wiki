@@ -1,5 +1,27 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
+## Week 08 Homework
+
+- summarize your challenges (and progress) on your wiki page
+
+- option 1: continue working on past assignments
+
+- option 2: remix photo access demo app
+
+  - **Due by Thursday 11:59pm Mar 31**
+
+### Week 08 Your Questions
+
+- Your Name: Your question
+
+### Week 08 Homework Links
+
+Put homework in individual git repo if you prefer
+
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+
+---
+
 ## Week 07 Homework
 
 - summarize your challenges (and progress) on your wiki page
@@ -20,9 +42,12 @@ Put homework in individual git repo if you prefer
 
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
 - Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git) -new audio project, WIP, will continue adding navigation
-- Sharan Mohanadoss [Week 7](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git) 
-- Ellie Huang [Week 7](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Artseum%20Practice)  
--Yilin Zou[Week 7][homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week7) -- updated the login button function (still have some problems) and trying to work on firebase
+- Sharan Mohanadoss [Week 7](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git)
+- Ellie Huang [Week 7](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Artseum%20Practice)
+- Yilin Zou[Week 7][homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week7) -- updated the login button function (still have some problems) and trying to work on firebase
+
+---
+
 ## Week 06 Homework
 
 - summarize your progress and challenges to date on your wiki page
@@ -57,6 +82,7 @@ Put homework in individual git repo if you prefer
 
 -Kristina You -- Still working on past assignments
 
+---
 
 ## Week 05 Homework
 
