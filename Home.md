@@ -22,7 +22,7 @@ Put homework in individual git repo if you prefer
 - Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git) -new audio project, WIP, will continue adding navigation
 - Sharan Mohanadoss [Week 7](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git) 
 - Ellie Huang [Week 7](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Artseum%20Practice)  
-
+-Yilin Zou[Week 7][homework](https://github.com/yilinzou/yilinzou-molab/tree/main/week7) -- updated the login button function (still have some problems) and trying to work on firebase
 ## Week 06 Homework
 
 - summarize your progress and challenges to date on your wiki page
