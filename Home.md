@@ -43,6 +43,7 @@ Put homework in individual git repo if you prefer
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
 - Yilin Zou -- the firebase connection
 - Sharan Mohanadoss -- [Week 8 Photo Filter ](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git)
+- Phil Lee --[HW](https://github.com/cl5535/Phil-Lee-molab.git) -added a navigation page, WIP
 
 ---
 
