@@ -1,5 +1,27 @@
 # Welcome to the Mobile App Development Lab 2022 content wiki
 
+## Week 09 Homework
+
+- summarize your challenges (and progress) on your wiki page
+
+- option 1: continue working on past assignments
+
+- option 2: remix video demo app
+
+  - **Due by Thursday 11:59pm Apr 7**
+
+### Week 09 Your Questions
+
+- Your Name: Your question
+
+### Week 09 Homework Links
+
+Put homework in individual git repo if you prefer
+
+- Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+
+---
+
 ## Week 08 Homework
 
 - summarize your challenges (and progress) on your wiki page
@@ -21,6 +43,7 @@ Put homework in individual git repo if you prefer
 - Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
 - Yilin Zou -- the firebase connection
 - Sharan Mohanadoss -- [Week 8 Photo Filter ](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git)
+
 ---
 
 ## Week 07 Homework
