@@ -18,7 +18,7 @@
 
 Put homework in individual git repo if you prefer
 
-- Your Name -- [Title of homework](Link homework eg. yourname-molab/Week05-Homework) -- any other comments
+- Ellie Huang -- [ArtSeum Work-In](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Artseum%20Practice)
 
 ---
 
