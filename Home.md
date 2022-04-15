@@ -34,6 +34,7 @@ Put homework in individual git repo if you prefer
 
 - Ellie Huang -- [ArtSeum Work-In](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Artseum%20Practice)
 - Sharan Mohanadoss - [Week 9](https://github.com/sharandoss/Sharan-Mohanadoss-Mobile-Applications-.git)
+- Frank Dulko -- [WEEK 9 HW](https://github.com/frankdulko/Gaggle-App/blob/main)
 
 ---
 
