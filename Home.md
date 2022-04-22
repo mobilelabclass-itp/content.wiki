@@ -8,7 +8,7 @@
 
 ### Week 10 Homework Links
 
-Document work on your final project in you wiki page.
+Document work on your final project in your wiki page.
 
 ---
 
