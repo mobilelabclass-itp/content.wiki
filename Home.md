@@ -12,6 +12,7 @@ For your final project git repo please include a README.md file that states your
 - Renfei -- [DeliverWay](https://github.com/renfei0317/renfei-wang-molab/tree/main/DeliverWay%2C%20Final%20Version)
 - Phililip -- [MoLab Player](https://github.com/cl5535/Phil-Lee-molab)
 - Frank -- [Gaggle](https://github.com/frankdulko/Gaggle-App)
+- Kristina -- [Nibble](https://github.com/kristinayou00/kristina-you-molab/blob/main/Furniture-App-UI-SwiftUI-main%20copy.zip) *File size was too big to upload- assets are not included in folder currently
 
 ---
 
