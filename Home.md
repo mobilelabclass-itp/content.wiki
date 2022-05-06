@@ -75,6 +75,7 @@ Put homework in individual git repo if you prefer
 - Frank Dulko --[WEEK 7 HW](https://github.com/frankdulko/Gaggle-App)
 - Ellie Huang -- [ArtSeum Work-In](https://github.com/elliehjx/Ellie--Huang-Molab/tree/main/Artseum%20Practice)
   -Kristina You -- [Link](https://github.com/kristinayou00/kristina-you-molab/tree/main/Artfinder)
+- Renfei Wang -- [PhotoPicker](https://github.com/renfei0317/renfei-wang-molab/tree/main/Photopicker)
 
 ---
 
