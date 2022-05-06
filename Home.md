@@ -14,6 +14,7 @@ For your final project git repo please include a README.md file that states your
 - Frank -- [Gaggle](https://github.com/frankdulko/Gaggle-App)
 - Kristina -- [Nibble](https://github.com/kristinayou00/kristina-you-molab/blob/main/Furniture-App-UI-SwiftUI-main%20copy.zip) *File size was too big to upload- assets are not included in folder currently
 - Yiting -- [CutenessIsJustice](https://github.com/yz7720/Yiting-Zeng-molab/tree/main/week%206)
+- Yona & Yilan -- [Pulse](https://github.com/yonaymoris/Pulse)
 
 ---
 
