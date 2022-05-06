@@ -7,6 +7,7 @@
 For your final project git repo please include a README.md file that states your goal for the project, what works, what does not work, any plans for future updates, and references to any sample code/tutorials/documentation used.
 
 - Your Name -- [Title ](Link to Final Project git repo)
+- Doris --[Twitter2](https://github.com/ddong819/Doris-Dong-Molab/tree/main/final)
 
 ---
 
